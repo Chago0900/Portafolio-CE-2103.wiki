@@ -41,4 +41,31 @@ El caso de uso tiene un diagrama y especificaciones
 ![](https://miro.medium.com/max/792/0*Argi8t1Gtl7lE-3d.png)
 
 
+## Calidad de Software
+
+Asegurar que el software realice su funcion correctamente y de la manera más óptima posible (costo, tamaño, rendimiento, etc).  
+
+Proceso eficiente: Seguimiento detallado durante la creación del software (comunicación con el cliente).  
+Buen proceso ⮕ mejor calidad de producto    
+
+### Factores importantes para asegurar calidad de software: 
+ 
+**Quality Control (QC):**  Evaluar un producto desarrollado y sus etapas  
+
+**Quality Assurance (QA):** Asegurar que el proceso de creación del producto es adecuado  
+
+**Testing:** Medida que verifica la calidad del producto final y sus etapas, ejecutándolo. Existen herramientas automatizadas. No se debe dejar hasta el final.    
+* Black Box:  
+* White Box:  
+
+**Framework vs Toolkit:**  
+
+
+**International Standard Organization (ISO):**  Grado de satisfaccion de requerimientos funcionales y no funcionales de un software.  
+La organización se encarga de promover los parámetros y normas que deben cumplir la fabricación, comunicación y comercio de varias ramas industriales y que sirven también para la calidad de los procesos productivos, control de las empresas y de las organizaciones internacionales que se dedican al perfeccionamiento de la calidad y seguridad de productos en el mundo.  
+
+**ISO/IEC 9126-1 Software Quality**  
+![External and Internal Quality of ISO/IEC 9126-1](https://www.researchgate.net/profile/Ali_Ameen2/publication/319077177/figure/fig4/AS:526413607911424@1502518192208/ISO-9126-quality-model-for-external-and-internal-quality-characteristics-and.png)
+
+Cómo evitar que el software se complique?  
 
