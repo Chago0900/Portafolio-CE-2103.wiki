@@ -69,3 +69,15 @@ La organización se encarga de promover los parámetros y normas que deben cumpl
 
 Cómo evitar que el software se complique?  
 
+## Algoritmos
+
+Sistema de resolución sistemática de problemas  
+
+* Se puede representar por pseudocódigo, diagramas de flujo, etc...   
+* Cada paso es definido con precisión  
+* Siempre con la misma entrada produce la misma salida  
+
+Big-O:  
+ 
+
+
