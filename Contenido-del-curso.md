@@ -80,4 +80,14 @@ Sistema de resolución sistemática de problemas
 Big-O:  
  
 
+## Algoritmos de Búsqueda  
+
+### Binary Search:  
+
+### Interpolation Search  
+
+### Hashing  
+
+### Pathfinding  
+
 
