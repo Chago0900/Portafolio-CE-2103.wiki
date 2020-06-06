@@ -1,18 +1,75 @@
 Welcome to the best Portafolio-CE-2103 wiki!
 
 
-## Endianess
+# Memory Management
 
-### Little endian  
+## Sistema operativo
 
+**Funciones principales (De alto nivel):**  
+* Provee una API (Application Programming Interface) para desarrolladores  
+* Controla todos los recursos de la máquina  
 
+**Funciones principales:**  
+* Manejo de procesos  
+* Manejo de memoria (Código):  
+⮕ La parte del sistema operativo encargada se llama "Memory Manager" 
+⮕ A nivel de programación cada programa en ejecución o proceso tiene una estructura para su memoria, este diseño puede depender del lenguaje de programación en el que sea escrito, pero conceptualmente es similar.   
+⮕ Existen varios enfoques sobre cómo manejar la memoria apropiadamente:  
+     * No separar de la memoria física 
+     * Espacios de dirección
+     * Memoria Virtual  
+* Manejo de archivos y discos  
+* Manejo de Input/Output (I/O)  
 
-### Big endian
+## Stack and Heap Memory
 
+### Stack 
+Es una estructura dinámica de datos que almacena la información sobre las subrutinas activas de un programa en ejecución. Cuando hacemos una llamada a una función, un bloque en el tope de la pila es reservado para guardar las variables locales junto con algunos datos necesarios para garantizar el funcionamiento adecuado de la estructura (como la dirección a la que tendrá que retornar el hilo de ejecución cuando termine la función). Después de retornar, el bloque de la pila que ocupaba el llamado, se libera para poder utilizarse más adelante de ser necesario.    
+Se llama pila de ejecución porque es una estructura de datos que funciona bajo el concepto de LIFO (last in first out). Esto hace que sea más sencillo mantener el control de los bloques que deben ser liberados, puesto que será aquel que esté en el tope de la pila.  
 
+![](http://codingornot.com/?attachment_id=5458)
 
-
+### Heap
+Es una estructura dinámica de datos utilizada para almacenar datos en ejecución. A diferencia de la pila de ejecución que solamente almacena las variables declaradas en los bloques previo a su ejecución, el heap permite reservar memoria dinámicamente, es decir, es el encargado de que la "magia" de la memoria dinámica ocurra. Las variables globales y estáticas también son almacenadas en él.  
+Como esta estructura de datos no sigue ninguna metodología, es un poco complicado mantener el control de los bloques de memoria reservados puesto que se pueden ocupar y liberar espacios en cualquier momento.  
   
+![](http://codingornot.com/?attachment_id=5459)
+
+## Punteros
+Un puntero es un tipo de datos cuyo valor es una dirección de memoria.  
+Cuando una variable de tipo puntero tiene almacenada una dirección de memoria, se dice que «apunta» al valor que está en esa dirección.
+
+### Declaración de punteros
+
+`#include <stdio.h>
+
+int main () {
+
+   int  var = 20;   /* actual variable declaration */
+   int  *ip;        /* pointer variable declaration */
+
+   ip = &var;  /* store address of var in pointer variable*/
+
+   printf("Address of var variable: %x\n", &var  );
+
+   /* address stored in pointer variable */
+   printf("Address stored in ip variable: %x\n", ip );
+
+   /* access the value using the pointer */
+   printf("Value of *ip variable: %d\n", *ip );
+
+   return 0;
+}
+'
+
+**Resultado:**  
+
+'
+Address of var variable: bffd8b3c  
+Address stored in ip variable: bffd8b3c  
+Value of *ip variable: 20  
+`
+
 ![](https://images.squarespace-cdn.com/content/v1/549dcda5e4b0a47d0ae1db1e/1490746414666-EM74IA60AFM16OEH9G22/ke17ZwdGBToddI8pDm48kOMlUb6YZjvz-j7uj5wTIAtZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PICROjhJFkM8GI5jSypQ9qrB6ZUKEpH8g8X8GW3p0wQZI/image-asset.png?format=500w)
 
 ***
@@ -91,3 +148,9 @@ Big-O:
 ### Pathfinding  
 
 
+## Backtracking
+  Se trata de un algoritmo o técnica de resolución de problemas recursivamente, intenrando contruir una solcuión incrementalmente, parte por parte, removiendo aquellas soluciones que no se consideran óptimas
+
+
+### Por fuerza bruta
+  Se consideran todas las soluciones posibles
