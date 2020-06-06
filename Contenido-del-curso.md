@@ -27,13 +27,13 @@ Welcome to the best Portafolio-CE-2103 wiki!
 Es una estructura dinámica de datos que almacena la información sobre las subrutinas activas de un programa en ejecución. Cuando hacemos una llamada a una función, un bloque en el tope de la pila es reservado para guardar las variables locales junto con algunos datos necesarios para garantizar el funcionamiento adecuado de la estructura (como la dirección a la que tendrá que retornar el hilo de ejecución cuando termine la función). Después de retornar, el bloque de la pila que ocupaba el llamado, se libera para poder utilizarse más adelante de ser necesario.    
 Se llama pila de ejecución porque es una estructura de datos que funciona bajo el concepto de LIFO (last in first out). Esto hace que sea más sencillo mantener el control de los bloques que deben ser liberados, puesto que será aquel que esté en el tope de la pila.  
 
-![](http://codingornot.com/?attachment_id=5458)
+
 
 ### Heap
 Es una estructura dinámica de datos utilizada para almacenar datos en ejecución. A diferencia de la pila de ejecución que solamente almacena las variables declaradas en los bloques previo a su ejecución, el heap permite reservar memoria dinámicamente, es decir, es el encargado de que la "magia" de la memoria dinámica ocurra. Las variables globales y estáticas también son almacenadas en él.  
 Como esta estructura de datos no sigue ninguna metodología, es un poco complicado mantener el control de los bloques de memoria reservados puesto que se pueden ocupar y liberar espacios en cualquier momento.  
   
-![](http://codingornot.com/?attachment_id=5459)
+![](https://i.stack.imgur.com/HOY4C.png)
 
 ## Punteros
 Un puntero es un tipo de datos cuyo valor es una dirección de memoria.  
@@ -70,12 +70,16 @@ Address stored in ip variable: bffd8b3c
 Value of *ip variable: 20  
 `
 
-![](https://images.squarespace-cdn.com/content/v1/549dcda5e4b0a47d0ae1db1e/1490746414666-EM74IA60AFM16OEH9G22/ke17ZwdGBToddI8pDm48kOMlUb6YZjvz-j7uj5wTIAtZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PICROjhJFkM8GI5jSypQ9qrB6ZUKEpH8g8X8GW3p0wQZI/image-asset.png?format=500w)
+## Garbage Collector
+* Algunos lenguajes como Java tienen Garbage Collector automatizado  
+* Normalmente funciona en dos fases:  
+⮕ Fase de marcado: Revisa si las celdas están siendo referenciadas o no  
+⮕ Fase de reclamo: Todas las celdas marcadas son retornadas al "memory pool"   
 
 ***
 
 
-## UML, Patrones y Calidad de Software
+# UML, Patrones y Calidad de Software
 
 ### UML  
 Tres tipos de modelos:  
@@ -97,6 +101,37 @@ El caso de uso tiene un diagrama y especificaciones
 
 ![](https://miro.medium.com/max/792/0*Argi8t1Gtl7lE-3d.png)
 
+## OOP (Object Oriented Paradigm)
+
+Se define como un paradigma de la programación, una manera de programar específica, donde se organiza el código en unidades denominadas clases, de las cuales se crean objetos que se relacionan entre sí para conseguir los objetivos de las aplicaciones. 
+ 
+**Objeto:**  
+Se caracteriza por dos cosas:  
+• Cualidades  
+• Comportamientos  
+Todos los objetos son referencias  
+
+**Abtracción:**  
+Tomar algo complicado y expresarlo en términos propios // Modelar en base a conceptos básicos  
+
+**Encapsulamiento:**  
+Privar los atributos de ser cambiados, solo leídos  
+• Todos los atributos de los objetos deben ser private  
+
+**Modificadores de acceso:**  
+• Public:  
+• Private:  
+• Protected:  
+• Friendly… nada:
+
+**Overload:**  
+Dos métodos con el mismo nombre, pero diferentes parámetros  
+  
+**Polimorfismo**  
+Definir clases diferentes que tienen metodos iguales, pero se comportan diferente
+  
+**Código:**  
+Crear clases que sirvan de “molde” para crear objetos en la clase principal con aquellos atributos. Clases = Moldes de los objetos  
 
 ## Calidad de Software
 
