@@ -189,3 +189,5 @@ Big-O:
 
 ### Por fuerza bruta
   Se consideran todas las soluciones posibles
+
+
