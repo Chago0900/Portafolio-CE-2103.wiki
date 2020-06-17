@@ -191,3 +191,22 @@ Big-O:
   Se consideran todas las soluciones posibles
 
 
+## Algoritmos Heurísticos
+
+### Algoritmos Géneticos
+
+* Se inspiran en los procesos de evolución biológica  
+* Algoritmos de búsqueda adaptativos  
+* Representan una especie de algoritmo de explotación inteligente  
+* No son directamente aleatorios. Utilizan información histórica  
+
+![](https://miro.medium.com/max/1400/1*BYDJpa6M2rzWNSurvspf8Q.png)
+
+**Fenotipo:**  
+Características observables del individuo.  
+
+**Genotipo:** 
+Código genético que determina las características del individuo  
+
+**Técnicas para elegir padres:**  
+* Wheel Selection  
