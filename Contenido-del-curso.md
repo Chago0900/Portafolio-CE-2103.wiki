@@ -210,3 +210,16 @@ Código genético que determina las características del individuo
 
 **Técnicas para elegir padres:**  
 * Wheel Selection  
+
+***
+
+## Web Application Server
+Despliega en el cliente el resultado de la ejecucion
+Servidor que ejecuta apps web
+## Web Server
+Informacion o paginas estaticas
+Albergan contenido html y lo despliega el cliente por http
+
+## Web Frameworks
+Un entorno de trabajo o framework, es un conjunto estandarizado de conceptos, prácticas y criterios para enfocar un tipo de problemática particular que sirve como referencia, para enfrentar y resolver nuevos problemas de índole similar. 
+Es un framework diseñado para apoyar el desarrollo de sitios web dinámicos, aplicaciones web y servicios web. Este tipo de frameworks intenta aliviar el exceso de carga asociado con actividades comunes usadas en desarrollos web. Por ejemplo, muchos framework proporcionan bibliotecas para acceder a bases de datos, estructuras para plantillas y gestión de sesiones, y con frecuencia facilitan la reutilización de código.
